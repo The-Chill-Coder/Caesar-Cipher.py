@@ -13,20 +13,3 @@ def caesar(text, shift, alphabets):
 
 plain_text = "your secret message"
 print(caesar(plain_text, 8, [string.ascii_lowercase, string.ascii_uppercase, string.punctuation]))
-
-
-
-
-
-'''plain_text = "ocean man"
-shift = 7
-shift %= 26
-
-alphabet = string.ascii_lowercase
-shifted = alphabet[shift:] + alphabet[:shift]
-table = str.maketrans(alphabet,shifted)
-
-encrypted = plain_text.translate(table)
-
-print(encrypted)'''
-#plain_text = "Ocean man take me by the hand, take me to the land"
